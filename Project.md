@@ -24,8 +24,8 @@ Goals:
 * Review a beer that you tried
 
 User interactions:
-* A Collector can see what beers a different Collector has reviewed
-* A Collector can see what other locations a LocationOwner owns
+* A Collector can see what Beers a different Collector has reviewed
+* A Collector can see what other Locations a LocationOwner owns
 
 DomainObject interactions:
 * A Collector can add a Review to a Beer
@@ -41,7 +41,7 @@ Goals:
 
 User interactions:
 * A LocationOwner can forbid a Reporter who is making false reports from making additional reports
-* A LocationOwner can send a message to all Collectors who follow their locations
+* A LocationOwner can send a message to all Collectors who follow their Locations
 
 DomainObject interactions:
 * A LocationOwner can confirm that they have a Beer in stock
@@ -62,13 +62,16 @@ DomainObject interactions:
 * A Reporter can add a new Location that isn't on the website yet
 
 ### Beer:
+DomainObject interactions:
 * A Beer can have many Reviews from different users.
 * A Beer can be located at many different Locations.
 
 ### Location:
+DomainObject interactions:
 * A Location can have many Beers available at it.
 * A Location can have many Reviews from different users.
 
 ### Review:
-* A review can be applied to a Beer.
-* A review can be applied to a Location.
+DomainObject interactions:
+* A Review can be applied to a Beer.
+* A Review can be applied to a Location.
