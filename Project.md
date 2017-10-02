@@ -1,10 +1,14 @@
 ## Project Description
-Craft beer is already a huge industry and continues to grow rapidly. Demand for the most popular craft beers far outstrips their availability as the breweries struggle to keep up. Stores that sell these beers 
+Craft beer is already a huge industry and continues to grow rapidly. Demand for the most popular craft beers far outstrips their availability as the breweries struggle to keep up.
+
 Beer drinkers who want to purchase cans of these beers have to either rely on the websites of the breweries or beer stores to update what they have available, or else try their luck by showing up and seeing what is in stock.
 
 My project website will make it easier for beer enthusiasts to find the beer that they love, and discover new beers that match their tastes.
+
 At its core the website is a repository of what beer is available where. Users will be able to curate a list of beers that they are looking for and be alerted when a beer on their list goes on sale nearby.
+
 This is made possible by the users and store owners that update the website by reporting when a beer is available at a particular location. Store owners are incentivised by being able to alert paying customers when they get a new shipment of beer in. Regular users are rewarded for reporting the availability of a beer by earning points that are tracked on a leaderboard.
+
 The website will allow users to import their beer wishlists and beer reviews from their profile on untappd.com, a popular beer rating website.
 
 DomainObjects:
